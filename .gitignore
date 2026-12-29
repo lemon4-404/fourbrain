@@ -1,0 +1,12 @@
+# Workspace and local credentials
+.obsidian/workspace*.json
+.obsidian/plugins/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
+Thumbs.db
+__pycache__/
