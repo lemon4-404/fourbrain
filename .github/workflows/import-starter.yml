@@ -31,7 +31,9 @@ jobs:
                   assert target.read_bytes() == z.read(i)
           print('Verified all 40 starter files')
           PY
-          python3 scripts/check_vault.py . --starter
+          checkroot=$(mktemp -d)
+          unzip -q 4Brain-V3-Blank.zip -d "$checkroot"
+          python3 "$checkroot/4Brain-V3-Blank/scripts/check_vault.py" "$checkroot/4Brain-V3-Blank" --starter
           git add --all
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
